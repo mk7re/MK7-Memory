@@ -57,6 +57,6 @@ BEGIN_NAMESPACE(Net)
 
         /M/NetworkEventModule m_network_event_module/0xB4/0x50/
         /M/sead::Delegate2R<NetworkItemEventDataMgr, NetworkEventModule::EventHandleArg const &, u8 const *, bool> m_event_handler_delegate/0x10/0x104/
-        /U/void */0x4/0x114/ // itemEventRecvHandler delegate ptr?
+        /M/sead::Delegate1R<Item::ItemDirector, NetworkItemEventDataMgr::SlotData const &, bool> *m_item_event_recv_handler_delegate/0x4/0x114/ // Item::ItemDirector::_itemEventRecvHandler delegate
     /END/
 }
