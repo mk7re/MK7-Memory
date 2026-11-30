@@ -39,6 +39,7 @@ BEGIN_NAMESPACE(Net)
         /M/NetworkPlayerDataManager *m_network_player_data_manager/0x4/0x2B8/
         /M/NetworkGhostUploadManager *m_network_ghost_upload_manager/0x4/0x2BC/
         /M/EventLogger *m_event_logger/0x4/0x2C0/
+        /M/NetworkItemSlotMgr *m_network_item_slot_mgr/0x4/0x2D0/
         /M/bool m_is_net_uninitialized/0x1/0x503/
     /END/
 }

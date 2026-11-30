@@ -42,6 +42,11 @@ BEGIN_NAMESPACE(Net)
             /M/f32 gravity/0x4/
         /END/
 
+        /START_STRUCT/NAME@SInitUse/SIZE@0x2/
+            /M/u8 player_id/0x1/
+            /M/u8 serial/0x1/
+        /END/
+
         // Below is the most likely pattern for SlotData,
         // with an array of indeterminate size. The game
         // reinterpret_casts the data member to one of

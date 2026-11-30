@@ -280,6 +280,7 @@ BEGIN_NAMESPACE(Net)
 	class NetworkGhostUploadManager;
 	class NetworkItemEventDataMgr;
 	class NetworkItemEventMgr;
+	class NetworkItemSlotMgr;
 	class NetworkMiiManager;
 	class NetworkPlayerData;
 	class NetworkPlayerDataManager;
