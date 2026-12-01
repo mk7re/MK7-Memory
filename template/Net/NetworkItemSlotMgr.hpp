@@ -14,7 +14,7 @@
 
 BEGIN_NAMESPACE(Net)
 {
-    /START_CLASS/NAME@NetworkItemSlotMgr/SIZE@0x264/BASE@Object::Actor/BSIZE@0x8/
+    /START_CLASS/NAME@NetworkItemSlotMgr/SIZE@0x26C/BASE@Object::Actor/BSIZE@0x8/
     public:
         enum class EEquipItemState : u32
         {
@@ -64,16 +64,19 @@ BEGIN_NAMESPACE(Net)
             /M/Takeover m_takeover/0x12/0x12/
         /END/
 
-        /START_STRUCT/NAME@Buffer/SIZE@0x254/BASE@NetworkDataManager<Node>/BSIZE@0x71/
+        /START_STRUCT/NAME@Buffer/SIZE@0x264/BASE@NetworkDataManager<Node>/BSIZE@0x71/
             /START_STRUCT/NAME@NodeIdPair/SIZE@0x8/
                 /M/Node *node/0x4/0x0/
                 /M/s32 id/0x4/0x4/
             /END/
 
             /M/Node m_nodes[KART_MAX]/0x120/0x71/
-            /M/sead::TListNode<NodeIdPair> m_node_id_pairs[KART_MAX]/0xA0/0x194/
+            /M/sead::TListNode<NodeIdPair> m_node_id_pair_nodes[KART_MAX]/0xA0/0x194/
+            /M/sead::TList<NodeIdPair> m_node_id_pair_list/0xC/0x234/
+            /U/bool/0x1/0x240/
+            /M/u32 m_frames[KART_MAX]/0x20/0x244/
         /END/
 
-        /M/Buffer m_buffer/0x254/0x8/
+        /M/Buffer m_buffer/0x264/0x8/
     /END/
 }
