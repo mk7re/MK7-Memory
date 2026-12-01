@@ -21,9 +21,14 @@ BEGIN_NAMESPACE(Net)
             
         };
 
-        enum class EStockItemState : u32
+        enum EStockItemState : u32
         {
-            
+            EStockItemState_Cleared,
+            EStockItemState_ReplacementItemRequested,
+            EStockItemState_ItemRequested,
+            EStockItemState_TripleItemObtained,
+            EStockItemState_DoubleItemObtained,
+            EStockItemState_SingleItemOrSevenObtained,
         };
 
         /START_CLASS/NAME@Node/SIZE@0x24/
@@ -31,6 +36,11 @@ BEGIN_NAMESPACE(Net)
             Node()
             {
                 m_player_bit = {};
+            }
+
+            inline auto hasObtainedItem() const
+            {
+                return m_stock_item_state == EStockItemState_TripleItemObtained || m_stock_item_state == EStockItemState_DoubleItemObtained || m_stock_item_state == EStockItemState_SingleItemOrSevenObtained;
             }
 
             /START_STRUCT/NAME@Takeover/SIZE@0x12/
