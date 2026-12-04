@@ -19,9 +19,9 @@ BEGIN_NAMESPACE(Object)
         void endRegistAnimation();
         void beginRegistMaterialAnimation(s32);
 
-        /M/sead::Vector3f m_scale/0xC/0x8/
+        /M/sead::Vector3f m_size/0xC/0x8/
         /M/sead::Matrix34f m_matrix/0x30/0x14/
-        /M/bool m_update_scale/0x1/0x44/
+        /M/bool m_update_size/0x1/0x44/
         /U/s32/0x4/0x48/
         /U/s32/0x4/0x4C/
         /U/s32/0x4/0x50/
