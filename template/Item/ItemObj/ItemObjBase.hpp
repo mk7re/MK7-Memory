@@ -113,7 +113,7 @@ BEGIN_NAMESPACE(Item)
         /M/Render::ShadowVolume *m_shadow_volume/0x4/0xF0/
         /M/bool m_is_thrown_backwards/0x1/0xF4/
         /M/sead::Vector2f m_stick/0x8/0xF8/
-        /U/bool m_has_reflected/0x1/0x100/
+        /M/bool m_has_reflected/0x1/0x100/
         /U/sead::Vector3f/0xC/0x104/
         /M/Effect::GameParticle *m_game_particle_1/0x4/0x110/
         /M/ItemReactProxy *m_item_react_proxy/0x4/0x114/
