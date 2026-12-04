@@ -100,10 +100,10 @@ BEGIN_NAMESPACE(Item)
         virtual void _0x114() = 0; // 69
 
         /M/Util::TStateObserver<ItemObjBase> m_state_observer_base/0x20/0x58/ // some ItemObjs also have a specialized Observer
-        /M/sead::Matrix34f m_draw_mtx/0x30/0x78/
+        /M/sead::Matrix34f m_draw_matrix/0x30/0x78/
         /M/sead::Vector3f m_position/0xC/0xA8/
         /M/sead::Vector3f m_starting_velocity/0xC/0xB4/
-        /M/f32 m_equip_scale/0x4/0xC0/
+        /M/f32 m_scale/0x4/0xC0/
         /M/sead::Vector3f m_velocity/0xC/0xC4/
         /M/f32 m_gravity/0x4/0xD0/
         /U/sead::Vector3f/0xC/0xD4/
@@ -113,7 +113,7 @@ BEGIN_NAMESPACE(Item)
         /M/Render::ShadowVolume *m_shadow_volume/0x4/0xF0/
         /M/bool m_is_thrown_backwards/0x1/0xF4/
         /M/sead::Vector2f m_stick/0x8/0xF8/
-        /U/u8/0x1/0x100/
+        /U/bool m_has_reflected/0x1/0x100/
         /U/sead::Vector3f/0xC/0x104/
         /M/Effect::GameParticle *m_game_particle_1/0x4/0x110/
         /M/ItemReactProxy *m_item_react_proxy/0x4/0x114/
