@@ -12,6 +12,8 @@ BEGIN_NAMESPACE(Object)
     class TDirectorArray : public TDirectorBase<T, Base, Util::TClassPtrArray<T>> {
     public:
         void deleteActor(T*);
+
+        u32 m_ptr_array_next_index;
     };
     static_assert(sizeof(TDirectorArray<void *, Actor>) == 0x1C);
 }
