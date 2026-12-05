@@ -18,6 +18,7 @@ BEGIN_NAMESPACE(Kart)
 {
     /START_CLASS/NAME@Director/SIZE@0x1A0/BASE@Object::TDirectorArray<Object::Actor, Object::TLinkSocket<Object::Actor, Object::Actor>>/BSIZE@0x28/
     public:
+        Camera *getCamera(s32 index) { return m_units(index)->m_camera; }
         Vehicle *getKart(s32 index) { return m_units(index)->m_vehicle; }
 
         void setPad(s32, System::KDPad *);
