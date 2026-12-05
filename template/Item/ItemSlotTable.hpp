@@ -4,13 +4,15 @@
 #include "../types.hpp"
 
 #include "../Object/Actor.hpp"
+#include "../Object/TDirectorArray.hpp"
+#include "../Object/TLinkSocket.hpp"
 
 #include <container/seadPtrArray.h>
 
 BEGIN_NAMESPACE(Item)
 {
-    // unused TDirectorBase?
-	/START_CLASS/NAME@ItemSlotTable/SIZE@0xA8/BASE@Object::Actor/BSIZE@0x8/
+    // NOTE: guessed TDirectorBase
+	/START_CLASS/NAME@ItemSlotTable/SIZE@0xA8/BASE@Object::TDirectorArray<Object::Actor, Object::TLinkSocket<Object::Actor, Object::Actor>>/BSIZE@0x28/
 	public:
         // NOTE: invented name
         enum ItemSlotTableIndex
