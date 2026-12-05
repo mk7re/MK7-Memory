@@ -16,6 +16,11 @@ BEGIN_NAMESPACE(Field)
     {
         return GetDirector()->m_course_info->m_jugem_point_accessor;
     }
+    
+    inline auto IsValidJugemPoint()
+    {
+        return GetJugemPointAccessor()->m_datas.size() != 0;
+    }
 
     inline MapdataJugemPoint *GetJugemPoint(s32 index)
     {

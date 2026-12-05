@@ -20,5 +20,14 @@ BEGIN_NAMESPACE(Field)
         return GetDirector()->m_course_info->m_start_point_accessor;
     }
 
-    void GetKartStartPosAtt(sead::Vector3f *, KDAttT *, s32);
+    void GetKartStartPosAtt(sead::Vector3f *position, KDAttT *rotation, s32 player_id)
+    {
+        auto const director = GetDirector();
+
+        if (position != nullptr)
+            *position = director->m_start_positions[player_id];
+
+        if (rotation != nullptr)
+            *rotation = director->m_start_rotations[player_id];
+    }
 }

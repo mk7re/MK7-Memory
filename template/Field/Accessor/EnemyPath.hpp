@@ -24,4 +24,6 @@ BEGIN_NAMESPACE(Field)
     {
         return GetDirector()->m_course_info->m_enemy_path_accessor;
     }
+
+    bool IsValidEnemyPath();
 }
