@@ -96,9 +96,6 @@ BEGIN_NAMESPACE(Item)
         virtual void stateInitAttacked() {}; // 66
         virtual void stateAttacked() {}; // 67
 
-        virtual void _0x110() = 0; // 68
-        virtual void _0x114() = 0; // 69
-
         /M/Util::TStateObserver<ItemObjBase> m_state_observer_base/0x20/0x58/ // some ItemObjs also have a specialized Observer
         /M/sead::Matrix34f m_draw_matrix/0x30/0x78/
         /M/sead::Vector3f m_position/0xC/0xA8/
