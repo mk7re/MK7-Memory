@@ -1,5 +1,6 @@
 #pragma once
 
+#include "../common.hpp"
 #include "../types.hpp"
 
 #include "../RaceSys/ETitleType.hpp"
@@ -26,5 +27,7 @@ BEGIN_NAMESPACE(System)
         /M/u32 wins/0x4/0x564/
         /M/u32 losses/0x4/0x568/
         /M/ProfileData profile_data/0x4/0x56C/
+        /U/u32/0x4/0x58C/
+        /M/u8 gyro_usages[GYRO_USAGE_MAX]/0x64/0x590/
     /END/
 }
