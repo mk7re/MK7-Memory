@@ -319,17 +319,30 @@ BEGIN_GLOBAL_NAMESPACE
 
         GrandPrix_2 = 6411,
 
-        Activated = 6441,
-        Deactivated = 6442,
+        StreetPassGrandPrix_1st = 6431,
+        StreetPassGrandPrix_2nd = 6432,
+        StreetPassGrandPrix_3rd = 6433,
+        StreetPassGrandPrix_4th = 6434,
+
+        StreetPass = 6440,
+        StreetPass_Activated = 6441,
+        StreetPass_Deactivated = 6442,
+
+        SpotPass = 6440,
+        SpotPass_Activated = 6441,
+        SpotPass_Deactivated = 6442,
 
         Region = 6460,
-        Display = 6461,
-        Hide = 6462,
+        Region_Display = 6461,
+        Region_Hide = 6462,
 
-        Show = 6471,
+        OnlineStatus = 6470,
+        OnlineStatus_Show = 6471,
+        OnlineStatus_Hide = 6472,
 
-        Use = 6481,
-        DontUse = 6482,
+        GyroSensor = 6480,
+        GyroSensor_Use = 6481,
+        GyroSensor_DontUse = 6482,
 
         /// Race
         Race_begin = 9000,
