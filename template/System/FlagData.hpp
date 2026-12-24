@@ -22,8 +22,9 @@ BEGIN_NAMESPACE(System)
             void set_title(RaceSys::ETitleType value) { title = std::to_underlying(value); }
         /END/
 
-        /START_STRUCT/NAME@MenuSettingData/SIZE@0x4/
-            /M/u32 play_body : 5, play_tire : 4, play_wing : 4, _unknown0 : 1, region : 1, online_status : 1, gyro_sensor : 1, cec_tire : 4, cec_wing : 4, _unknown1 : 1, _unknown2 : 1, cec_body : 5/0x4/0x0/
+        /START_STRUCT/NAME@MenuSettingData/SIZE@0x8/
+            /M/u32 won_every_cup : 1, streetpassed_someone : 1, already_entered_community_menu : 1, have_10000vr : 1, mirror_mode_unlocked : 1, _unknown5 : 1, already_watched_credits : 1, _unknown6 : (1 + 8 + 8), play_driver : 5, _unknown4 : 3/0x4/0x0/ // System::ESequenceOpenFlag
+            /M/u32 play_body : 5, play_tire : 4, play_wing : 4, _unknown0 : 1, region : 1, online_status : 1, gyro_sensor : 1, cec_tire : 4, cec_wing : 4, _unknown1 : 1, _unknown2 : 1, cec_body : 5/0x4/0x4/
         /END/
         
         /START_STRUCT/NAME@CecGrandPrixData/SIZE@0x4/
@@ -35,8 +36,7 @@ BEGIN_NAMESPACE(System)
         /M/u32 wins/0x4/0x564/
         /M/u32 losses/0x4/0x568/
         /M/ProfileData profile_data/0x4/0x56C/
-        /U/u32/0x4/0x584/
-        /M/MenuSettingData menu_setting_data/0x4/0x588/
+        /M/MenuSettingData menu_setting_data/0x8/0x584/
         /M/CecGrandPrixData cec_grand_prix_data/0x4/0x58C/
         /M/u8 gyro_usages[GYRO_USAGE_MAX]/0x64/0x590/
     /END/
