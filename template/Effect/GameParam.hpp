@@ -35,7 +35,7 @@ BEGIN_NAMESPACE(Effect)
             // Per course. The first entry starts at [2] because the game takes `m_course_id_increment` (which is 2 in EffectParam.bin)
             // + the course id to index into this array
             /M/sead::Color4f m_color[std::to_underlying(RaceSys::ECourseID::MAX) + 2]/0x2a0/0x0/
-            // If 1, the color data eill be taken from the color array above, instead of using a default hardcoded color.
+            // If 1, the color data will be taken from the color array above, instead of using a default hardcoded color.
             // Also per course, and indexed like the `m_color` array.
             /M/s32 m_allow_custom_colors[std::to_underlying(RaceSys::ECourseID::MAX) + 2]/0xa8/0x2a0/
         /END/

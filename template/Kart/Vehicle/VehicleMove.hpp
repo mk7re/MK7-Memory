@@ -124,20 +124,39 @@ BEGIN_NAMESPACE(Kart)
 		/M/f32 m_yaw_strength/0x4/0xF24/
 		/M/f32 m_forward_speed/0x4/0xF2C/
 		/M/f32 m_forward_speed_ratio/0x4/0xF30/ // m_forward_speed / m_current_max_speed_base, 0 when moving backwards
+		// Like `m_forward_speed_ratio`, but capped to 1.0
+		/M/f32 m_capped_speed_ratio/0x4/0xF34/
+		// Always positive, includes the speed while going backwards
+		/M/f32 m_absolute_speed_ratio/0x4/0xF38/
+		// Quadratic ease-out curve with t = m_capped_speed_ratio
+		// See https://jmath.pitt.nz/easing/quadratic-out/
+		/M/f32 m_speed_ease_out_factor/0x4/0xF3C/
+		// It combines the speed and velocity.
+		// Its range is between 0 and 1, but in practice it quickly rises to 1, even at lower speeds
+		/M/f32 m_speed_velocity_factor/0x4/0xF40/
 		/M/sead::Vector3f m_forward_dir/0xC/0xF44/ // a direction of the kart that the AI takes as straight ahead
 		// The current max speed of the vehicle, including the current coin amount.
 		// Doesn't count the max speed when in offroad, etc.
+		/M/sead::Vector3f m_forward_vel/0xC/0xF74/
 		/M/f32 m_current_max_speed_base/0x4/0xF80/
-		/M/f32 m_current_max_speed_2/0x4/0xF84/
+		// Like `m_current_max_speed_effective`, but doesn't take into account the star, slipstream nor CPU speed.
+		// Mostly used for checking if you can drift by checking if your speed ratio is 55% or higher
+		/M/f32 m_current_max_speed/0x4/0xF84/
 		// The actual, true current max speed, taking into account other speed limiters,
 		// such as the lightning or star. Also includes CPU rubberbanding
-		/M/f32 m_current_max_speed/0x4/0xF88/
+		/M/f32 m_current_max_speed_effective/0x4/0xF88/
 		/M/DashType m_current_boost_type/0x4/0xF98/
 		/M/s32 m_boost_frames/0x4/0xF9C/
 		/M/s32 m_boost_duration_per_type[8]/0x20/0xFA0/
 		/M/f32 m_boost_speed/0x4/0xFC0/	// Maximum speed when the boost is applied
 		/M/f32 m_boost_accel/0x4/0xFC4/
+		// When colliding with another kart's slipstream collider, this value is set to 15.
+		// It decrements if not colliding, and when reaching 0, the slipstream charge will reset.
+		/M/s32 m_delay_allow_draft_frames/0x4/0xFD0/
+		/M/s32 m_draft_charge_frames/0x4/0xFD4/
 		/M/s32 m_draft_frames/0x4/0xFD8/
+		/M/s32 m_wheel_spin_frames/0x4/0xFE4/	// Frames while failing a start boost
+		/M/bool m_road_is_trickable/0x1/0xFE8/
 		/M/s32 m_trick_frames/0x4/0xFF0/
 		/M/s32 m_star_frames/0x4/0xFF4/
 		/M/s32 m_ink_frames/0x4/0xFF8/
