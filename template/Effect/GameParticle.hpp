@@ -22,8 +22,9 @@ BEGIN_NAMESPACE(Effect)
         void setKartInfo_PlayerID(s32);
 
         /M/GameParam m_game_param/0x4/0x60/
-        /M/GameParam m_game_param_color/0x4/0x64/
+        /M/GameParam_Color m_game_param_color/0x4/0x64/
         /M/Kart::InfoProxy *m_kart_info/0x4/0x68/
-        /M/bool m_0x6c/0x1/0x6c/
+        // If `true`, the scale of the particle will be updated to match the vehicle's scale.
+        /M/bool m_use_vehicle_size/0x1/0x6c/
     /END/
 }

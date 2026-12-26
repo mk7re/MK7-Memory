@@ -15,3 +15,4 @@
 #define NUM_COURSES_PER_CUP (NUM_RACE_COURSES / NUM_CUPS)
 #define NUM_ENGINE_CLASSES 4
 #define NUM_SCROLL_LIST_VISIBLE_ENTRIES 5
+#define NUM_LIGHTSET 6  // How many unique lights a course collision triangle can have, not counting the default light or shadow.

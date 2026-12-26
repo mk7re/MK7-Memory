@@ -1,6 +1,7 @@
 #pragma once
 
 #include "../types.hpp"
+#include "../CSVUtil/CSVParam.hpp"
 
 #include <gfx/seadColor.h>
 
@@ -21,6 +22,7 @@ BEGIN_NAMESPACE(Effect)
         /M/f32 m_alpha_near/0x4/0x8C0/
         /M/f32 m_alpha_dist/0x4/0x8C4/
         /M/sead::Color4f m_color/0x10/0x8C8/
-        /U/bool/0x1/0x8E4/
+        /M/CSVUtil::CSVParam *m_csvparam/0x4/0x8E0/    // GPUPtclStripe
+        /M/bool m_dont_set_stripe_info_from_csvparam/0x1/0x8E4/
     /END/
 }

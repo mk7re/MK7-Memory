@@ -2,6 +2,7 @@
 
 #include "../types.hpp"
 
+#include <container/seadListImpl.h>
 #include <gfx/seadColor.h>
 #include <heap/seadDisposer.h>
 #include <math/seadMatrix.h>
@@ -56,11 +57,12 @@ BEGIN_NAMESPACE(LibEffect)
         Particle(const sead::SafeString &, s32);
 
         /M/s32 m_emitter_set_id/0x4/0x10/
-        /M/s32 m_0x14/0x4/0x14/
-        /M/s32 m_emitter_set_idx/0x4/0x18/
-        /M/s32 m_0x24/0x4/0x24/
+        /M/s32 m_group_id/0x4/0x14/
+        /M/s32 m_resource_idx/0x4/0x18/
+        /M/u8 m_handle[8]/0x8/0x1c/     // sead::ptcl::Handle
+        // Set to `true` if the type is `ParticleOE`
+        /M/bool m_is_oe/0x1/0x24/ 
         /M/sead::Matrix34f m_matrix/0x30/0x28/
-        /M/s32 m_0x58/0x4/0x58/
-        /M/s32 m_0x5c/0x4/0x5c/
+        /M/sead::ListNode m_node/0x8/0x58/
     /END/
 }
