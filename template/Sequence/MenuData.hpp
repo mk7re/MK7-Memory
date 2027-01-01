@@ -50,7 +50,7 @@ BEGIN_NAMESPACE(Sequence)
         /M/MenuSingle_Ghost *m_menu_single_ghost/0x4/0x2c/
         /M/BaseRacePage *m_base_race_page/0x4/0x30/
         /M/MenuWifi_Confirm *m_menuwifi_confirm/0x4/0x34/
-        /M/MenuSingle_Chara *m_menuwifi_chara/0x4/0x38/
+        /M/MenuSingle_Chara *m_menusingle_chara/0x4/0x38/
         /M/s32 m_flag_heap_idx/0x4/0x3c/
         /M/sead::ExpHeap *m_flag_heaps[8]/0x20/0x40/
         /M/BootTask::EState m_boot_task_resume_state/0x1/0x60/ // BootTask state to resume once the Boot scene runs

@@ -33,17 +33,22 @@ BEGIN_NAMESPACE(UI)
 
         /START_CLASS/NAME@AnimationItem/SIZE@0x14/VTABLE@True/
         public:
-            enum AnimationKind {
-                NO_PLAY = -1,
-                ONCE = 0,
-                LOOP,
-                HOLD
+            enum class EAnimationType : u8 {
+                DEFAULT,
+                // Plays the animation backwards.
+                REVERSE,
+                // Represents a version of an animation with a configurable stopping point.
+                // For example, if an animation has 100 frames, and its "stopByRate" is set to 0.75,
+                // then the animation will end at frame 75 (instead of at frame 100).
+                STOP_BY_RATE
             };
 
-            enum AnimationType {
-                DEFAULT,
-                REVERSE,
-                STOP_BY_RATE
+            union AnimationParameter {
+                // Used by types DEFAULT and REVERSE.
+                // "-1" means that the animation will stop once it finishes (i.e. it won't play another animation).
+                s32 m_next_anim_index;
+                // Used by type "STOP_BY_RATE".
+                f32 m_stop_frame;
             };
 
             virtual void _0x0(); // 0
@@ -65,8 +70,8 @@ BEGIN_NAMESPACE(UI)
             }
 
             /M/sead::SafeString m_name/0x8/0x4/
-            /M/s32 m_animation_kind/0x4/0xC/
-            /M/u8 m_animation_type/0x1/0x10/
+            /M/AnimationParameter m_parameter/0x4/0xC/
+            /M/EAnimationType m_type/0x1/0x10/
         /END/
 
         /START_CLASS/NAME@AnimationFamily/SIZE@0x20/VTABLE@True/

@@ -45,10 +45,13 @@ BEGIN_NAMESPACE(UI)
         /M/sead::Delegate1R<CursorMove, CursorItem *, s32> m_on_next_delegate/0x10/0x4/
         /M/s32 m_num_rows/0x4/0x14/
         /M/s32 m_num_columns/0x4/0x18/
-        /U/u8/0x1/0x1c/
         // If `true`, the cursor will roll over when attempting to select prior to the first option,
-        // or after the last option
-        /M/bool m_roll_over/0x1/0x1d/
-        /U/s32/0x4/0x20/
+        // or after the last option (left-right).
+        /M/bool m_roll_over_horizontal/0x1/0x1c/
+         // If `true`, the cursor will roll over when attempting to select prior to the first option,
+        // or after the last option (up-down).
+        /M/bool m_roll_over_vertical/0x1/0x1d/
+        // The value is preserved when the cursor moves to special entries outside the normal grid.
+        /M/s32 m_last_valid_selected_column/0x4/0x20/
     /END/
 }

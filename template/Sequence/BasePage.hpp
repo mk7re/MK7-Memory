@@ -92,53 +92,53 @@ BEGIN_NAMESPACE(Sequence)
         void clearEnemy(s32);
         void initRaceNo();
         void loadCourse();
-        void setCourseID(ECup, s32);
-        void setDemoMode();
-        void setRaceMode(RaceSys::CRaceMode);
-        void setRaceRank(s32, u16);
-        void setTeamMode(bool);
-        void setTeamType(s32, RaceSys::ETeamType);
-        void setWiFiRate(s32, const RaceSys::Rate &);
+        static void setCourseID(ECup, s32);
+        static void setDemoMode();
+        static void setRaceMode(RaceSys::CRaceMode);
+        static void setRaceRank(s32, u16);
+        static void setTeamMode(bool);
+        static void setTeamType(s32, RaceSys::ETeamType);
+        static void setWiFiRate(s32, const RaceSys::Rate &);
         void completeNext(s32);
         void copyRaceInfo();
-        void setRacePoint(s32, u16);
-        void setTotalRank(s32, u16);
+        static void setRacePoint(s32, u16);
+        static void setTotalRank(s32, u16);
         void clearRaceInfo();
         void completeScene(s32);
-        void setPlayerType(s32, RaceSys::EPlayerType);
-        void setReplayMode(bool);
+        static void setPlayerType(s32, RaceSys::EPlayerType);
+        static void setReplayMode(bool);
         void clearAllPlayer();
         void clearRacePoint();
         void loadNextCourse(bool);
         void saveRandomSeed(RaceSys::RaceDirector *);
-        void setItemPattern(RaceSys::EItemPattern);
-        void setRawCourseID(RaceSys::ECourseID);
+        static void setItemPattern(RaceSys::EItemPattern);
+        static void setRawCourseID(RaceSys::ECourseID);
         void updateRaceInfo();
         void restoreRaceInfo();
         void updateMenuState();
-        void setUniqTotalRank(s32, u16);
+        static void setUniqTotalRank(s32, u16);
         void calcNormalControl();
-        void setMasterPlayerID(s32);
+        static void setMasterPlayerID(s32);
         u32 getFixedRandomSeed();
-        void setFixedRandomSeed(u32);
-        void setHalfFixedRandomSeed(u32);
-        void setCameraTargetPlayerID(s32);
-        void setCC(RaceSys::EEngineLevel);
-        void setCup(ECup);
-        void setBody(s32, RaceSys::EBodyID);
-        void setTire(s32, RaceSys::ETireID);
-        void setWing(s32, RaceSys::EWingID);
+        static void setFixedRandomSeed(u32);
+        static void setHalfFixedRandomSeed(u32);
+        static void setCameraTargetPlayerID(s32);
+        static void setCC(RaceSys::EEngineLevel);
+        static void setCup(ECup);
+        static void setBody(s32, RaceSys::EBodyID);
+        static void setTire(s32, RaceSys::ETireID);
+        static void setWing(s32, RaceSys::EWingID);
         void enterPre(Section::EFadeKind, u32);
         void initMenu(s32);
         void openMenu(u32);
-        void setParts(s32, RaceSys::EBodyID, RaceSys::ETireID, RaceSys::EWingID, RaceSys::EScrewID);
-        void setScrew(s32, RaceSys::EScrewID);
+        static void setParts(s32, RaceSys::EBodyID, RaceSys::ETireID, RaceSys::EWingID, RaceSys::EScrewID);
+        static void setScrew(s32, RaceSys::EScrewID);
         void closeMenu();
-        void setDriver(s32, RaceSys::EDriverID, RaceSys::EPlayerType);
-        void setMirror(bool);
-        void setRaceNo(s32);
+        static void setDriver(s32, RaceSys::EDriverID, RaceSys::EPlayerType);
+        static void setMirror(bool);
+        static void setRaceNo(s32);
 #if GAME_VERSION != ALL_DLP
-        void FUN_004d337c();    // 0x004d337c (VERSION_USA_REV1)
+        void setStateDelayTimes();    // 0x004d337c (VERSION_USA_REV1)
 #endif
 
         static void convertEnterCodeImpl(const sead::SafeString &);
@@ -182,10 +182,10 @@ BEGIN_NAMESPACE(Sequence)
         /M/s32 m_0x90/0x4/0x90/
         /M/s32 m_0x94/0x4/0x94/
         /M/s32 m_0x98/0x4/0x98/
-        /M/s32 m_0x9C/0x4/0x9C/
-        /M/s32 m_0xA0/0x4/0xA0/
-        /M/s32 m_0xA4/0x4/0xA4/
-        /M/s32 m_0xA8/0x4/0xA8/
+        /M/s32 m_state_enter_delay_time/0x4/0x9C/
+        /M/s32 m_state_complete_delay_time/0x4/0xA0/
+        /M/s32 m_state_start_delay_time/0x4/0xA4/
+        /M/s32 m_state_close_delay_time/0x4/0xA8/
         // Controls created in the `Sequence::BasePage::setupControl_*` functions are appended to this array
         /M/sead::FixedPtrArray<UI::BaseFastControl, 100> m_controls/0x19C/0xAC/
         // Controls that are common to most menus, such as the B button and others.

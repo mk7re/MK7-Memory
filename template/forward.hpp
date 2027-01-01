@@ -489,6 +489,7 @@ BEGIN_NAMESPACE(UI)
 	class BgRaceMapFlowerControl;
 	class BgRaceMapLeafControl;
 	class BgView;
+	class CharaButton;
 	class Control;
 	class ControlAnimator;
 	class ControlInitializer;
@@ -516,6 +517,7 @@ BEGIN_NAMESPACE(UI)
 	class MessageIDConverter;
 	class MessageWriter;
 	class MessageString;
+	class MiiButton;
 	class OKButton;
 	class OKButton2;
 	class OKButton3;

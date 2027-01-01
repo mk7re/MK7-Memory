@@ -10,6 +10,7 @@
 #include "../RaceSys/EBodyID.hpp"
 #include "../RaceSys/ETireID.hpp"
 #include "../RaceSys/EWingID.hpp"
+#include "MiiManager.hpp"
 #include "EOnlineState.hpp"
 #include "EarthModel.hpp"
 #include "EScene.hpp"
@@ -36,10 +37,10 @@ BEGIN_NAMESPACE(Menu3D)
 		void cancelBlind();
 		void resumeMiiIntroduction(Mii::Face *);
 		void hideMii();
-		void getMiiStorage();
+		MiiManager::MiiStorage *getMiiStorage();
 		void setMiiPoseMatrix(const sead::Matrix34f &);
 		void freeMiiStorageByPlayerID(s32);
-		void getMiiStorageByStorageID_withFree(s32);
+		MiiManager::MiiStorage *getMiiStorageByStorageID_withFree(s32);
 		void clearMii(s32);
 		void hideGarage();
 		void deleteModel();
@@ -55,7 +56,7 @@ BEGIN_NAMESPACE(Menu3D)
 		void decideCharacter(s32, bool);
 		void onWFCOKStateFunc();
 		void updateTurnTable_();
-		void isDecidedCharacter();
+		bool isDecidedCharacter();
 		void onMultiOKStateFunc();
 		void onSingleOKInitFunc();
 		void onWFCModeStateFunc();
@@ -119,16 +120,16 @@ BEGIN_NAMESPACE(Menu3D)
 		void showModel();
 		void createModel(const Kart::KartPartsConstructParam &, bool);
 		void cleanupModel();
-		void getWingScale() const;
+		f32 getWingScale() const;
 		void setUnlock(const Kart::KartPartsConstructParam &);
 		void openLockDriver();
 		void openWing();
 		void closeWing();
-		void getCameraPos() const;
-		void isEndEarthRotation() const;
-		void getShutterOpenRatio() const;
-		void isEndMiiIntroduction() const;
-		void isNormalEarthRotation() const;
+		const sead::Vector3f &getCameraPos() const;
+		bool isEndEarthRotation() const;
+		f32 getShutterOpenRatio() const;
+		bool isEndMiiIntroduction() const;
+		bool isNormalEarthRotation() const;
 
 		/M/CameraManager *m_camera_manager/0x4/0x28/
 		/U/s32/0x4/0x2c/

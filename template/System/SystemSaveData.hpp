@@ -77,6 +77,10 @@ BEGIN_NAMESPACE(System)
         void setGhostUpdate(RaceSys::ECourseID, bool);
         void setGrandPrixData(const RaceSys::GrandPrixData &, RaceSys::EGrandPrixID, RaceSys::EEngineLevel, bool);
         void getLastMenuSetting(RaceSys::EDriverID *, RaceSys::EBodyID *, RaceSys::ETireID *, RaceSys::EWingID *);
+#if GAME_VERSION != ALL_DLP
+        // 0x00449ff8 (VERSION_USA_REV1)
+        void setLastMenuSetting(RaceSys::EDriverID *, RaceSys::EBodyID *, RaceSys::ETireID *, RaceSys::EWingID *);
+#endif
         RaceSys::EGrandPrixRecord getMinimumGPRecord();
         bool isAbleToUploadPlayerLog();
         void updatePlayerLogUploadDate();
