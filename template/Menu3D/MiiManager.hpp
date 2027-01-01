@@ -24,7 +24,7 @@ BEGIN_NAMESPACE(Menu3D)
 
         /START_CLASS/NAME@MiiBody/SIZE@0xc/
 	    public:
-			void boneFuncWorld_(s32, sead::Matrix34f *)
+			void boneFuncWorld_(s32, sead::Matrix34f *);
 			void boneFuncHead_(sead::Matrix34f *);
 #if GAME_VERSION != ALL_DLP
 			MiiBody();
