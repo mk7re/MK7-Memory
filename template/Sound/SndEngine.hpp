@@ -8,6 +8,8 @@
 #include "../forward.hpp"
 #include "../types.hpp"
 
+#include <nw/snd/snd_SoundStartable.h>
+
 BEGIN_NAMESPACE(Sound)
 {
     /START_CLASS/NAME@SndEngine/SIZE@0xB0/BASE@Object::TDirectorList<SndBase, Object::ActorEngine>/BSIZE@0x1C/
@@ -24,7 +26,7 @@ BEGIN_NAMESPACE(Sound)
         /END/
 
         void sceneEnter(System::SceneID);
-        void startSound(SndHandle *, u32, void * /* nw::snd::SoundStartable::StartInfo* */);
+        void startSound(SndHandle *, u32, nw::snd::SoundStartable::StartInfo *);
         SndHandle *startSysSe(u32);
         void stopTitleBgm();
         SndSysSe *getSceneSysSe();
@@ -41,7 +43,7 @@ BEGIN_NAMESPACE(Sound)
         bool isSceneFinishedFadeOut();
         void fadeIn(s32);
         void fadeOut(s32);
-        void holdSound(SndHandle *, u32, void * /* nw::snd::SoundStartable::StartInfo* */);
+        void holdSound(SndHandle *, u32, nw::snd::SoundStartable::StartInfo *);
         SndEngine();
 
         using creator_t = void (*)(SndEngine *, SDirectorList *);
